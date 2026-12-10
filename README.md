@@ -141,5 +141,5 @@ advance-devops-int-333/
 
 **Course:** INT-333 – DevOps & Advanced Configuration Management  
 **Maintained By:** Shubham Kumar Urvs  
-**Original Syllabus Source:** [INT333-DevOps-Syllabus](https://github.com/divyakumari1107/INT333-DevOps-Syllabus) by Divya Kumari  
+**Original Syllabus Source:** [INT333-DevOps-Syllabus]
 **Syllabus Checklist:** [SYLLABUS.md](./SYLLABUS.md)
